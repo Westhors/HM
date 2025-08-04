@@ -15,7 +15,7 @@ class UserSeeder extends Seeder
     {
         User::create([
             'name' => 'StarPlus Company',
-            'email' => 'admin@starplus.agency',
+            'email' => 'ahmedredasa3eed@gmail.com',
             'is_admin' => true, // Admin flag
             'birth_day' => '1990-01-01',
             'job' => 'Full-Stack Developer | Web, Mobile & IT Solutions',
